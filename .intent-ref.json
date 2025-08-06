@@ -1,0 +1,13 @@
+{
+  "version": "1.0",
+  "reference": {
+    "id": "pitchdeck",
+    "name": "Pitchdeck",
+    "description": "",
+    "type": "artifact",
+    "subtype": "code",
+    "projects": [],
+    "created": "2025-08-06T22:02:04.131Z",
+    "modified": "2025-08-06T22:02:04.131Z"
+  }
+}
